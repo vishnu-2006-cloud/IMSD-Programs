@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <script>
+    function checkEmail() {
+      var email = document.getElementById("email").value;
+      var pattern = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-z]{2,}$/;
+      if (pattern.test(email)) {
+        alert("Valid Email✅");
+      } else {
+        alert("Invalid Email");
+      }
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Page</h2>
+  E-mail: <input type="text" id="email">
+  <button type="button" onclick="checkEmail()">Validate</button>
+</body>
+</html>

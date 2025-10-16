@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <script>
+    function checkName() {
+      var name = document.getElementById("name").value;
+      var pattern = /^[A-Za-z][A-Za-z0-9]{5,}$/;
+      if (pattern.test(name)) {
+        alert("Valid Name");
+      } else {
+        alert("Invalid Name");
+      }
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Page</h2>
+  Name: <input type="text" id="name">
+  <button type="button" onclick="checkName()">Validate</button>
+</body>
+</html>

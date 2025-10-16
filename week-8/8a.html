@@ -1,0 +1,25 @@
+<html>
+<head>
+  <title>Large Number</title>
+  <script>
+    function largenumber() {
+      var a = parseFloat(prompt("Enter the first number:"));
+      var b = parseFloat(prompt("Enter the second number:"));
+      var c = parseFloat(prompt("Enter the third number:"));
+
+      if (a > b && a > c) {
+        document.write(a + " is the largest number");
+      } else if (b > a && b > c) {
+        document.write(b + " is the largest number");
+      } else if (c > a && c > b) {
+        document.write(c + " is the largest number");
+      } else if (a === b && b === c) {
+        document.write("EQUAL NUMBERS");
+      } else {
+        document.write("Two or more numbers are equal and largest");
+      }
+    }
+  </script>
+</head>
+<body onload = "largenumber();"></body>
+</html>   

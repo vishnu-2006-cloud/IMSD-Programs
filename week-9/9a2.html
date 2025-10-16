@@ -1,0 +1,21 @@
+<html>
+<head>
+    <script>
+        function fibonacci() {
+            let n = prompt("Enter the Number:");
+            n = parseInt(n);
+            let a = 0, b = 1, next;
+
+            document.write("Fibonacci Series: <br>");
+
+            for (let i = 1; i <= n; i++) {
+                document.write(a + "<br>");
+                next = a + b;
+                a = b;
+                b = next;
+            }
+        }
+    </script>
+</head>
+<body onload="fibonacci()"></body>
+</html>

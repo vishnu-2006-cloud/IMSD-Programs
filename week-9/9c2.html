@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration</title>
+  <script>
+    function checkMobile() {
+      var mobile = document.getElementById("mobile").value;
+      var pattern = /^[0-9]{10}$/;
+      if (pattern.test(mobile)) {
+        alert("Valid Mobile No");
+      } else {
+        alert("Invalid Mobile No");
+      }
+    }
+  </script>
+</head>
+<body>
+  <h2>Registration Page</h2>
+  Mobile: <input type="text" id="mobile">
+  <button type="button" onclick="checkMobile()">Validate</button>
+</body>
+</html>

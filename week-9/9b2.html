@@ -1,0 +1,31 @@
+<html>
+    <body>
+        <button onclick="fibonacci()">Fibonacci</button>
+        <button onclick="factorial()">Factorial</button>
+
+        <script>
+           function fibonacci(){
+    let n = parseInt(prompt("Enter the Number:"));
+    let a=0, b=1, next;
+    document.write("Fibonacci Series:<br>");
+    document.write(a + " ");
+    while(b <= n){
+        document.write(b + " ");
+        next = a + b;
+        a = b;
+        b = next;
+    }
+}
+</script>
+        <script>
+            function factorial() {
+            let n = parseInt(prompt("Enter a number: "));
+            let fact = 1;
+            for (let i = 1; i <= n; i++) {
+                fact = fact * i;
+            }
+            document.write("output for " + n + " is " + fact);
+        }
+        </script>
+    </body>
+</html>
